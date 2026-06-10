@@ -1,0 +1,99 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://d2nyrg7awe24i" path="res://Scripts/MazeManager.cs" id="1"]
+[ext_resource type="Script" uid="uid://drck2x1vfqe4f" path="res://Scripts/HUD.cs" id="2"]
+[ext_resource type="PackedScene" path="res://Scenes/Player.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://Scenes/Bullet.tscn" id="4"]
+[ext_resource type="PackedScene" path="res://Scenes/Enemy.tscn" id="5"]
+[ext_resource type="PackedScene" path="res://Scenes/Item.tscn" id="6"]
+[ext_resource type="PackedScene" path="res://Scenes/EnemyShark.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://Scenes/EnemyPyramid.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://Scenes/Worm.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://Scenes/EnemyGhost.tscn" id="10"]
+
+
+
+
+[node name="Game" type="Node2D"]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(704, 496)
+
+[node name="MazeManager" type="Node2D" parent="."]
+
+script = ExtResource("1")
+ItemScene = ExtResource("6")
+EnemyScenes = [ExtResource("5"), ExtResource("7"), ExtResource("8"), ExtResource("10")]
+
+WormScene = ExtResource("9")
+BulletScene = ExtResource("4")
+
+
+
+[node name="Player" parent="." instance=ExtResource("3")]
+BulletScene = ExtResource("4")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+script = ExtResource("2")
+
+[node name="ScoreLabel" type="Label" parent="HUD"]
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 200.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+
+[node name="LivesLabel" type="Label" parent="HUD"]
+offset_left = 10.0
+offset_top = 40.0
+offset_right = 200.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+
+[node name="LevelLabel" type="Label" parent="HUD"]
+anchor_right = 1.0
+offset_top = 10.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 2
+
+[node name="ItemsLabel" type="Label" parent="HUD"]
+anchor_right = 1.0
+offset_top = 40.0
+offset_bottom = 70.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 2
+
+[node name="GameOverLabel" type="Label" parent="HUD"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -30.0
+offset_right = 150.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(1, 0.2, 0.2, 1)
+theme_override_font_sizes/font_size = 48
+text = "GAME OVER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LevelClearedLabel" type="Label" parent="HUD"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -30.0
+offset_right = 150.0
+offset_bottom = 30.0
+theme_override_colors/font_color = Color(0.2, 1, 0.2, 1)
+theme_override_font_sizes/font_size = 48
+text = "LEVEL CLEARED!"
+horizontal_alignment = 1
+vertical_alignment = 1

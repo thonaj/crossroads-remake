@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Shadow -->
+  <ellipse cx="16" cy="31" rx="5" ry="1" fill="#000000" opacity="0.15"/>
+  <!-- Worm body segments -->
+  <ellipse cx="16" cy="20" rx="6" ry="4" fill="#7fff00"/>
+  <ellipse cx="14" cy="15" rx="5" ry="3.5" fill="#6eef00"/>
+  <ellipse cx="12" cy="11" rx="4" ry="3" fill="#5ddf00"/>
+  <!-- Head -->
+  <ellipse cx="10" cy="8" rx="3.5" ry="2.5" fill="#4ccf00"/>
+  <!-- Eyes -->
+  <circle cx="9" cy="7" r="1.2" fill="#ffffff"/>
+  <circle cx="11" cy="7" r="1.2" fill="#ffffff"/>
+  <circle cx="9" cy="7" r="0.6" fill="#000000"/>
+  <circle cx="11" cy="7" r="0.6" fill="#000000"/>
+  <!-- Antennae -->
+  <line x1="8" y1="6" x2="6" y2="3" stroke="#4ccf00" stroke-width="0.8"/>
+  <line x1="12" y1="6" x2="14" y2="3" stroke="#4ccf00" stroke-width="0.8"/>
+  <circle cx="6" cy="3" r="0.8" fill="#7fff00"/>
+  <circle cx="14" cy="3" r="0.8" fill="#7fff00"/>
+  <!-- Mouth -->
+  <ellipse cx="8" cy="9" rx="1" ry="0.4" fill="#2a8a00"/>
+  <!-- Body stripes -->
+  <line x1="13" y1="17" x2="19" y2="17" stroke="#5ddf00" stroke-width="0.5"/>
+  <line x1="12" y1="19" x2="20" y2="19" stroke="#5ddf00" stroke-width="0.5"/>
+</svg>
